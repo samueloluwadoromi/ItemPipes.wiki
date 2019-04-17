@@ -4,5 +4,4 @@
 4. In the command, execute the command `give basicpipe`. This should add some pipes into the toolbox.
 5. Also in the command, execute `give suctions`. This adds suction to the toolbox.
 
-
-
+![](file:///C:/Users/ileri/Pictures/Terasology/Terasology%20basicpipe%20and%20suction.PNG)
